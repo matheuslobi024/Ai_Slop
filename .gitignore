@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-.env
-database/database.db
-static/ebooks/*
-static/covers/*
-static/videos/*
